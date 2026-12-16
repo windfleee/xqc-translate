@@ -1,0 +1,6 @@
+interface:
+  display_name: "xQc 英文翻译"
+  short_description: "把你的发言翻成 xQc 直播风格的英文口语，支持连续对话"
+  default_prompt: "使用 $xqc-translate 开启连续翻译，把我接下来的发言翻成 xQc 风格英文。"
+policy:
+  allow_implicit_invocation: true
